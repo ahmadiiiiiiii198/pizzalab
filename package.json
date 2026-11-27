@@ -1,0 +1,9 @@
+{
+  "name": "pizzalab",
+  "version": "1.0.0",
+  "description": "PIZZALAB - Laboratorio di Pizza Italiana Innovativa",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
