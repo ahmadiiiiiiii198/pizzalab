@@ -1,7 +1,7 @@
 // Service Worker for Order Dashboard
 // Handles background notifications and keeps the app running even when screen is off
 
-const APP_VERSION = '2026.12.23.cf005';
+const APP_VERSION = '2026.12.23.cf006';
 const CACHE_NAME = 'pizzalab-v2025.10.8.1759926313029';
 const urlsToCache = [
   '/',
