@@ -253,7 +253,7 @@ const Hero = () => {
                   }}
                   onError={(e) => {
                     // Try fallback image
-                    const fallbackImage = 'https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80';
+                    const fallbackImage = 'https://pizzalab-api.adib-ahmadi1998.workers.dev/media/hero/hero-pizzalab.jpg';
                     if (e.currentTarget.src !== fallbackImage) {
                       e.currentTarget.src = fallbackImage;
                     } else {

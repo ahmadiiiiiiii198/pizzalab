@@ -36,7 +36,7 @@ const HeroContentEditor = () => {
     subtitleFont: 'inter',
     heading: '🍕 RURÀL PIZZA',
     subheading: 'Laboratorio di pizza italiana innovativa con ingredienti freschi e tecniche moderne',
-    backgroundImage: 'https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80'
+    backgroundImage: 'https://pizzalab-api.adib-ahmadi1998.workers.dev/media/hero/hero-pizzalab.jpg'
   });
   const { toast } = useToast();
 
@@ -54,8 +54,8 @@ const HeroContentEditor = () => {
         subtitleFont: heroContent.subtitleFont || 'inter',
         heading: heroContent.heading || '🍕 PIZZERIA Regina 2000',
         subheading: heroContent.subheading || 'Autentica pizza italiana preparata con ingredienti freschi e forno a legna tradizionale nel cuore di Torino',
-        backgroundImage: heroContent.backgroundImage || 'https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
-        heroImage: heroContent.heroImage || 'https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80'
+        backgroundImage: heroContent.backgroundImage || 'https://pizzalab-api.adib-ahmadi1998.workers.dev/media/hero/hero-pizzalab.jpg',
+        heroImage: heroContent.heroImage || 'https://pizzalab-api.adib-ahmadi1998.workers.dev/media/hero/hero-pizzalab.jpg'
       });
     }
   }, [heroContent, isLoading]);
@@ -121,8 +121,8 @@ const HeroContentEditor = () => {
         subtitleFont: heroContent.subtitleFont || 'inter',
         heading: heroContent.heading || 'Ruràl Pizza - Laboratorio di Pizza Italiana',
         subheading: heroContent.subheading || 'Autentica pizza italiana preparata con ingredienti freschi e forno a legna tradizionale nel cuore di Torino',
-        backgroundImage: heroContent.backgroundImage || 'https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
-        heroImage: heroContent.heroImage || 'https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80'
+        backgroundImage: heroContent.backgroundImage || 'https://pizzalab-api.adib-ahmadi1998.workers.dev/media/hero/hero-pizzalab.jpg',
+        heroImage: heroContent.heroImage || 'https://pizzalab-api.adib-ahmadi1998.workers.dev/media/hero/hero-pizzalab.jpg'
       });
     }
   };

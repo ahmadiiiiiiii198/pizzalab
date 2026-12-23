@@ -233,8 +233,8 @@ const DEFAULT_LOGO_SETTINGS = {
 };
 
 const DEFAULT_NAVBAR_LOGO_SETTINGS = {
-  logoUrl: "/src/assets/efes-logo.svg",
-  altText: "EFES KEBAP - Ristorante Pizzeria Logo",
+  logoUrl: "https://pizzalab-api.adib-ahmadi1998.workers.dev/media/branding/logo-pizzalab.png",
+  altText: "PIZZALAB Torino Logo",
   showLogo: true,
   logoSize: "medium" as "small" | "medium" | "large",
 };
@@ -259,8 +259,8 @@ const DEFAULT_HERO_CONTENT: HeroContent = {
   subtitleFont: "inter",
   heading: "Ruràl Pizza - Laboratorio di Pizza Italiana",
   subheading: "Autentica pizza italiana nel cuore di Torino",
-  backgroundImage: "https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
-  heroImage: "https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+  backgroundImage: "https://pizzalab-api.adib-ahmadi1998.workers.dev/media/hero/hero-pizzalab.jpg",
+  heroImage: "https://pizzalab-api.adib-ahmadi1998.workers.dev/media/hero/hero-pizzalab.jpg"
 };
 
 // Preload hero content for faster loading with localStorage cache
