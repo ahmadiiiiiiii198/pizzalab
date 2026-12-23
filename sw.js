@@ -1,7 +1,7 @@
 // Service Worker for Order Dashboard
 // Handles background notifications and keeps the app running even when screen is off
 
-const APP_VERSION = '2025.10.8.1759926313029';
+const APP_VERSION = '2026.12.23.cf005';
 const CACHE_NAME = 'pizzalab-v2025.10.8.1759926313029';
 const urlsToCache = [
   '/',
@@ -54,7 +54,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   // IMPORTANT: Skip Supabase API calls to prevent mobile database issues
-  if (event.request.url.includes('supabase.co') || 
+  if (event.request.url.includes('workers.dev') || event.request.url.includes('supabase.co') || 
       event.request.url.includes('foymsziaullphulzhmxy.supabase.co')) {
     console.log('🔄 Bypassing service worker for Supabase API:', event.request.url);
     return; // Let the browser handle Supabase requests directly

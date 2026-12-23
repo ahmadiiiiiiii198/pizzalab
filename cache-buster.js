@@ -2,7 +2,7 @@
 // Version: 2025.10.8.1759926313029
 // Generated: 2025-10-08T12:25:13.044Z
 
-const APP_VERSION = '2025.10.8.1759926313029';
+const APP_VERSION = '2026.12.23.cf005';
 
 (function() {
   'use strict';

@@ -1,0 +1,24 @@
+{
+  "name": "pizzalab-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-23",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "pizzalab-db",
+      "database_id": "5641afba-2206-426e-bca3-9d349efb010e"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "MEDIA",
+      "bucket_name": "pizzalab-media"
+    }
+  ]
+}
